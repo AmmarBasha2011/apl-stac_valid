@@ -2,7 +2,7 @@
   "name": "stac_valid",
   "package": "stac_valid",
   "version": "1.0.0",
-  "title": "مكتبة stac_valid — مكتبة stac_validator للغة APL للغة APL",
+  "title": "مكتبة stac_valid للغة APL",
   "description": "مكتبة stac_validator للغة APL. كلمات عربية للغة APL تلف حزمة stac_validator.",
   "entry": "stac_valid_funcs.py",
   "license": "PSF-2.0",
